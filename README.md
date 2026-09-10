@@ -1,9 +1,14 @@
 # Ansh Infotech Solution
 
-- Rebranding ID: 67b6b1650d6d55afc2a9f06c
-- User ID: 63f2e90e9f778755122cbd44
-- App name: Ansh Infotech Solution
-- Product name: Button Sender
+Ansh Infotech Solution by Ansh Infotech Solution.
 
-App logo: https://api.digibulkmarketing.com/media/rebranding/ansh-infotech/logo.png
-![App Logo](https://api.digibulkmarketing.com/media/rebranding/ansh-infotech/logo.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/ansh-infotech/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **Ansh Infotech Solution** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/ansh-infotech/releases/latest) and reinstall.
